@@ -30,7 +30,7 @@ I'm a Full-Stack Developer based in Winnipeg, Canada, passionate about building 
 **UI Libraries & Animation**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mui,materialui" />
+  <img src="https://skillicons.dev/icons?i=mui,shadcn,motion" />
 </p>
 
 **Backend & Database**
