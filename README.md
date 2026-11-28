@@ -59,6 +59,15 @@ I'm a Full-Stack Developer based in Winnipeg, Canada, passionate about building 
       <p>
         Work Note replaces traditional paper-based workflows with a centralized digital platform for managing work orders, inventory, parts, and working hours.
       </p>
+      <p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/Better_Auth-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
+</p>
       <strong>Key Features:</strong>
       <ul>
         <li>Work order management</li>
@@ -77,7 +86,7 @@ I'm a Full-Stack Developer based in Winnipeg, Canada, passionate about building 
     </td>
   </tr>
 </table>
-**WS Web Solutions**
+**GELOTECH**
 > Personal portfolio website showcasing development skills, projects, and services.
 
 - Modern responsive design
