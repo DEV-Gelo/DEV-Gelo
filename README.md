@@ -49,14 +49,34 @@ I'm a Full-Stack Developer based in Winnipeg, Canada, passionate about building 
 
 ### 🚀 Featured Projects
 
-**Work Note**
-> A business workflow management application designed to digitize and automate paper-based processes.
-
-- Authentication & Authorization
-- Progressive Web App (PWA)
-- Business Process Automation
-- Responsive Interface
-
+<table>
+  <tr>
+    <td width="100%">
+      <h3>📝 Work Note — Business Management System</h3>
+      <p>
+        A full-stack web application developed for AL-CAL Industrial to digitize and automate daily business operations.
+      </p>
+      <p>
+        Work Note replaces traditional paper-based workflows with a centralized digital platform for managing work orders, inventory, parts, and working hours.
+      </p>
+      <strong>Key Features:</strong>
+      <ul>
+        <li>Work order management</li>
+        <li>Inventory and parts tracking</li>
+        <li>Working hours management</li>
+        <li>Authentication and authorization</li>
+        <li>Progressive Web App (PWA)</li>
+        <li>Business process automation</li>
+      </ul>
+      <p>
+        <strong>Role:</strong> Full-Stack Developer
+      </p>
+      <p>
+        <a href="https://www.work-note.website/" target="_blank">🌐 Live Demo</a>
+      </p>
+    </td>
+  </tr>
+</table>
 **WS Web Solutions**
 > Personal portfolio website showcasing development skills, projects, and services.
 
