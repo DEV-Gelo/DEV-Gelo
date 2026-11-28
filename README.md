@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Oleg Chychkov - Full-Stack Developer" />
+</p>
 <h1 align="center">Hi 👋, I'm Oleg</h1>
 <h3 align="center">Full-Stack Developer | Building Digital Products & Business Solutions</h3>
 
