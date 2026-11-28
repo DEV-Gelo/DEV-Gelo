@@ -21,23 +21,29 @@ I'm a Full-Stack Developer based in Winnipeg, Canada, passionate about building 
 
 ### 🛠️ Tech Stack
 
-**Frontend**
-- React
-- Next.js
-- TypeScript
-- JavaScript
-- Tailwind CSS
+**Frontend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind" />
+</p>
+
+**UI Libraries & Animation**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mui,materialui" />
+</p>
 
 **Backend & Database**
-- Node.js
-- PostgreSQL
-- REST APIs
 
-**Tools**
-- Git
-- GitHub
-- VS Code
-- Figma
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,postgres,supabase" />
+</p>
+
+**Tools & Workflow**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+</p>
 
 ### 🚀 Featured Projects
 
