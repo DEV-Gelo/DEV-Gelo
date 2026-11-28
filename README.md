@@ -66,6 +66,6 @@ I'm a Full-Stack Developer based in Winnipeg, Canada, passionate about building 
 ### 🤝 Connect With Me
 
 <p align="left">
-  <a href="www.linkedin.com/in/oleg-chychkov-a63038234" target="_blank">LinkedIn</a> •
+  <a href="https://linkedin.com/in/oleg-chychkov-a63038234" target="_blank">LinkedIn</a> •
   <a href="https://github.com/DEV-Gelo">GitHub</a>
 </p>
