@@ -84,6 +84,7 @@ I'm a Full-Stack Developer based in Winnipeg, Canada, passionate about building 
       </p>
       <p>
         <a href="https://www.work-note.website/" target="_blank">🌐 Live Demo</a>
+        <span>Demo Access: User registration and authentication are required to explore the application.</span>
       </p>
     </td>
   </tr>
