@@ -11,17 +11,17 @@
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
 I'm a Full-Stack Developer based in Winnipeg, Canada, passionate about building modern web applications and digital solutions that solve real-world problems.
 
-- 🚀 Developing web applications, business tools, and SaaS products.
-- ⚙️ Interested in business process automation and scalable solutions.
-- 💡 Focused on creating practical software with great user experience.
-- 🌱 Continuously learning and improving my development skills.
-- 📍 Based in Winnipeg, Manitoba, Canada.
+-  Developing web applications, business tools, and SaaS products.
+-  Interested in business process automation and scalable solutions.
+-  Focused on creating practical software with great user experience.
+-  Continuously learning and improving my development skills.
+-  Based in Winnipeg, Manitoba, Canada.
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Frontend Development**
 
@@ -49,7 +49,7 @@ I'm a Full-Stack Developer based in Winnipeg, Canada, passionate about building 
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
 </p>
 
-### 🚀 Featured Projects
+### Featured Projects
 
 <table>
   <tr>
@@ -95,14 +95,14 @@ I'm a Full-Stack Developer based in Winnipeg, Canada, passionate about building 
 - Project showcase
 - Contact integration
 
-### 📊 GitHub Statistics
+### GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=DEV-Gelo&show_icons=true&theme=dark&hide_border=true" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEV-Gelo&layout=compact&theme=dark&hide_border=true" height="165" />
 </p>
 
-### 🤝 Connect With Me
+### Connect With Me
 
 <p align="left">
   <a href="https://linkedin.com/in/oleg-chychkov-a63038234" target="_blank">LinkedIn</a> •
