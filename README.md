@@ -124,12 +124,42 @@ I'm a Full-Stack Developer based in Winnipeg, Canada, passionate about building 
     </td>
   </tr>
 </table>
-**GELOTECH**
-> Personal portfolio website showcasing development skills, projects, and services.
-
-- Modern responsive design
-- Project showcase
-- Contact integration
+<table>
+  <tr>
+    <td width="100%">
+      <h3>💻 GELOTECH — Web Solutions</h3>
+      <p>
+        A modern web development portfolio website built to showcase digital solutions, development services, and web projects.
+      </p>
+      <p>
+        GELOTECH represents a professional web development brand focused on building modern websites, custom web applications, and digital solutions that help businesses establish their online presence and improve their operations.
+      </p>
+      <strong>Key Features:</strong>
+      <ul>
+        <li>Modern and responsive website design</li>
+        <li>Professional portfolio and project showcase</li>
+        <li>Web development services presentation</li>
+        <li>Interactive UI elements and smooth animations</li>
+        <li>Responsive layouts for desktop, tablet, and mobile devices</li>
+        <li>Contact integration for potential clients</li>
+        <li>Optimized user experience and navigation</li>
+      </ul>
+      <p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
+</p>
+      <p>
+        <strong>Role:</strong> Full-Stack Developer & Founder
+      </p>
+      <p>
+        <a href="#" target="_blank">🌐 Live Demo</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ### GitHub Statistics
 
