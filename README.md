@@ -89,6 +89,41 @@ I'm a Full-Stack Developer based in Winnipeg, Canada, passionate about building 
     </td>
   </tr>
 </table>
+<table>
+  <tr>
+    <td width="100%">
+      <h3>Two Sister Cleaning — Business Landing Page</h3>
+      <p>
+        A modern, responsive landing page developed for a cleaning service business to establish its online presence and showcase its services.
+      </p>
+      <p>
+        The website provides potential customers with a clear overview of cleaning services, business information, and an intuitive way to explore available solutions.
+      </p>
+      <strong>Key Features:</strong>
+      <ul>
+        <li>Modern and responsive landing page design</li>
+        <li>Service presentation and business information</li>
+        <li>Intuitive navigation and user-friendly interface</li>
+        <li>Responsive layouts for desktop, tablet, and mobile devices</li>
+        <li>Interactive UI elements and smooth animations</li>
+        <li>Clear calls to action to encourage customer inquiries</li>
+        <li>Reusable components and maintainable code structure</li>
+      </ul>
+      <p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
+</p>
+      <p>
+        <strong>Role:</strong> Full-Stack Developer
+      </p>
+      <p>
+        <a href="https://www.twosisterss.ca/" target="_blank">🌐 Live Demo</a>
+      </p>
+    </td>
+  </tr>
+</table>
 **GELOTECH**
 > Personal portfolio website showcasing development skills, projects, and services.
 
